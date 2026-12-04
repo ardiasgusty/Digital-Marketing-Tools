@@ -3,7 +3,7 @@
   "year": 2026,
   "authorId": 8,
   "authorName": "Siska Irma Diana",
-  "lastSyncedAt": "2026-12-03T13:21:16.020Z",
+  "lastSyncedAt": "2026-12-04T07:51:46.556Z",
   "holidays": [
     "2026-01-01",
     "2026-01-05",
@@ -22,6 +22,24 @@
     "2026-12-25"
   ],
   "articles": [
+    {
+      "wordpressId": 14032,
+      "authorId": 8,
+      "title": "Jangan Lupa Service Menyeluruh Jelang Libur Nataru 2027",
+      "link": "https://www.honda-bintaro.com/jangan-lupa-service-menyeluruh-jelang-libur-nataru-2027/",
+      "publishedAt": "2026-12-04T13:41:06",
+      "modifiedAt": "2026-12-04T13:41:06",
+      "thumbnailUrl": "https://www.honda-bintaro.com/wp-content/uploads/2026/12/Jangan-Lupa-Service-Menyeluruh-Jelang-Libur-Nataru-2027-240x300.webp"
+    },
+    {
+      "wordpressId": 14036,
+      "authorId": 8,
+      "title": "Mudah dan Praktis! Begini Cara Cek Harga Sparepart Honda",
+      "link": "https://www.honda-bintaro.com/mudah-dan-praktis-begini-cara-cek-harga-sparepart-honda/",
+      "publishedAt": "2026-12-03T14:02:52",
+      "modifiedAt": "2026-12-04T14:07:22",
+      "thumbnailUrl": "https://www.honda-bintaro.com/wp-content/uploads/2026/12/Mudah-dan-Praktis-Begini-Cara-Cek-Harga-Sparepart-Honda-240x300.webp"
+    },
     {
       "wordpressId": 14026,
       "authorId": 8,
