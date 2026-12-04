@@ -3,13 +3,21 @@
   "year": 2026,
   "property": "367491218",
   "dateTimezone": "Asia/Jakarta",
-  "lastSyncedAt": "2026-12-03T13:27:09.164174+00:00",
+  "lastSyncedAt": "2026-12-04T08:04:08.561621+00:00",
   "months": [
     {
       "month": "2026-01",
       "startDate": "2026-01-01",
       "endDate": "2026-01-31",
       "articles": [
+        {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
         {
           "wordpressId": 14026,
           "metrics": null
@@ -623,6 +631,14 @@
       "startDate": "2026-02-01",
       "endDate": "2026-02-28",
       "articles": [
+        {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
         {
           "wordpressId": 14026,
           "metrics": null
@@ -1287,6 +1303,14 @@
       "endDate": "2026-03-31",
       "articles": [
         {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
+        {
           "wordpressId": 14026,
           "metrics": null
         },
@@ -1944,6 +1968,14 @@
       "startDate": "2026-04-01",
       "endDate": "2026-04-30",
       "articles": [
+        {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
         {
           "wordpressId": 14026,
           "metrics": null
@@ -2632,6 +2664,14 @@
       "startDate": "2026-05-01",
       "endDate": "2026-05-31",
       "articles": [
+        {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
         {
           "wordpressId": 14026,
           "metrics": null
@@ -3405,6 +3445,14 @@
       "startDate": "2026-06-01",
       "endDate": "2026-06-30",
       "articles": [
+        {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
         {
           "wordpressId": 14026,
           "metrics": null
@@ -4218,6 +4266,14 @@
       "startDate": "2026-07-01",
       "endDate": "2026-07-31",
       "articles": [
+        {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
         {
           "wordpressId": 14026,
           "metrics": null
@@ -5046,6 +5102,14 @@
       "startDate": "2026-08-01",
       "endDate": "2026-08-31",
       "articles": [
+        {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
         {
           "wordpressId": 14026,
           "metrics": null
@@ -5889,6 +5953,14 @@
       "startDate": "2026-09-01",
       "endDate": "2026-09-30",
       "articles": [
+        {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
         {
           "wordpressId": 14026,
           "metrics": null
@@ -6777,6 +6849,14 @@
       "startDate": "2026-10-01",
       "endDate": "2026-10-31",
       "articles": [
+        {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
         {
           "wordpressId": 14026,
           "metrics": null
@@ -7760,6 +7840,14 @@
       "startDate": "2026-11-01",
       "endDate": "2026-11-30",
       "articles": [
+        {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
         {
           "wordpressId": 14026,
           "metrics": null
@@ -8891,8 +8979,16 @@
     {
       "month": "2026-12",
       "startDate": "2026-12-01",
-      "endDate": "2026-12-02",
+      "endDate": "2026-12-03",
       "articles": [
+        {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
         {
           "wordpressId": 14026,
           "metrics": null
@@ -8900,8 +8996,8 @@
         {
           "wordpressId": 14009,
           "metrics": {
-            "views": 2.0,
-            "activeUsers": 2.0,
+            "views": 4.0,
+            "activeUsers": 3.0,
             "engagementSeconds": 0.0,
             "averageEngagementSeconds": 0.0
           }
@@ -8909,17 +9005,17 @@
         {
           "wordpressId": 14005,
           "metrics": {
-            "views": 3.0,
-            "activeUsers": 3.0,
-            "engagementSeconds": 28.0,
-            "averageEngagementSeconds": 9.333333333333334
+            "views": 5.0,
+            "activeUsers": 5.0,
+            "engagementSeconds": 37.0,
+            "averageEngagementSeconds": 7.4
           }
         },
         {
           "wordpressId": 14013,
           "metrics": {
-            "views": 2.0,
-            "activeUsers": 2.0,
+            "views": 3.0,
+            "activeUsers": 3.0,
             "engagementSeconds": 0.0,
             "averageEngagementSeconds": 0.0
           }
@@ -8949,10 +9045,10 @@
         {
           "wordpressId": 13972,
           "metrics": {
-            "views": 1.0,
-            "activeUsers": 1.0,
+            "views": 3.0,
+            "activeUsers": 2.0,
             "engagementSeconds": 3.0,
-            "averageEngagementSeconds": 3.0
+            "averageEngagementSeconds": 1.5
           }
         },
         {
@@ -8966,7 +9062,12 @@
         },
         {
           "wordpressId": 13966,
-          "metrics": null
+          "metrics": {
+            "views": 1.0,
+            "activeUsers": 1.0,
+            "engagementSeconds": 0.0,
+            "averageEngagementSeconds": 0.0
+          }
         },
         {
           "wordpressId": 13958,
@@ -8983,7 +9084,12 @@
         },
         {
           "wordpressId": 13991,
-          "metrics": null
+          "metrics": {
+            "views": 1.0,
+            "activeUsers": 1.0,
+            "engagementSeconds": 0.0,
+            "averageEngagementSeconds": 0.0
+          }
         },
         {
           "wordpressId": 13986,
@@ -9000,7 +9106,12 @@
         },
         {
           "wordpressId": 13945,
-          "metrics": null
+          "metrics": {
+            "views": 1.0,
+            "activeUsers": 1.0,
+            "engagementSeconds": 0.0,
+            "averageEngagementSeconds": 0.0
+          }
         },
         {
           "wordpressId": 13937,
@@ -9041,10 +9152,10 @@
         {
           "wordpressId": 13890,
           "metrics": {
-            "views": 2.0,
-            "activeUsers": 2.0,
+            "views": 3.0,
+            "activeUsers": 3.0,
             "engagementSeconds": 73.0,
-            "averageEngagementSeconds": 36.5
+            "averageEngagementSeconds": 24.333333333333332
           }
         },
         {
@@ -9057,7 +9168,12 @@
         },
         {
           "wordpressId": 13875,
-          "metrics": null
+          "metrics": {
+            "views": 1.0,
+            "activeUsers": 1.0,
+            "engagementSeconds": 0.0,
+            "averageEngagementSeconds": 0.0
+          }
         },
         {
           "wordpressId": 13864,
@@ -9082,10 +9198,10 @@
         {
           "wordpressId": 13851,
           "metrics": {
-            "views": 2.0,
-            "activeUsers": 2.0,
-            "engagementSeconds": 5.0,
-            "averageEngagementSeconds": 2.5
+            "views": 5.0,
+            "activeUsers": 5.0,
+            "engagementSeconds": 61.0,
+            "averageEngagementSeconds": 12.2
           }
         },
         {
@@ -9102,7 +9218,12 @@
         },
         {
           "wordpressId": 13839,
-          "metrics": null
+          "metrics": {
+            "views": 1.0,
+            "activeUsers": 1.0,
+            "engagementSeconds": 0.0,
+            "averageEngagementSeconds": 0.0
+          }
         },
         {
           "wordpressId": 13818,
@@ -9162,7 +9283,12 @@
         },
         {
           "wordpressId": 13736,
-          "metrics": null
+          "metrics": {
+            "views": 1.0,
+            "activeUsers": 1.0,
+            "engagementSeconds": 0.0,
+            "averageEngagementSeconds": 0.0
+          }
         },
         {
           "wordpressId": 13732,
@@ -9208,11 +9334,21 @@
         },
         {
           "wordpressId": 13683,
-          "metrics": null
+          "metrics": {
+            "views": 1.0,
+            "activeUsers": 1.0,
+            "engagementSeconds": 0.0,
+            "averageEngagementSeconds": 0.0
+          }
         },
         {
           "wordpressId": 13678,
-          "metrics": null
+          "metrics": {
+            "views": 2.0,
+            "activeUsers": 1.0,
+            "engagementSeconds": 53.0,
+            "averageEngagementSeconds": 53.0
+          }
         },
         {
           "wordpressId": 13674,
@@ -9382,10 +9518,10 @@
         {
           "wordpressId": 13497,
           "metrics": {
-            "views": 2.0,
-            "activeUsers": 2.0,
+            "views": 3.0,
+            "activeUsers": 3.0,
             "engagementSeconds": 7.0,
-            "averageEngagementSeconds": 3.5
+            "averageEngagementSeconds": 2.3333333333333335
           }
         },
         {
@@ -9514,7 +9650,12 @@
         },
         {
           "wordpressId": 13195,
-          "metrics": null
+          "metrics": {
+            "views": 1.0,
+            "activeUsers": 1.0,
+            "engagementSeconds": 0.0,
+            "averageEngagementSeconds": 0.0
+          }
         },
         {
           "wordpressId": 13186,
@@ -9532,10 +9673,10 @@
         {
           "wordpressId": 13173,
           "metrics": {
-            "views": 1.0,
-            "activeUsers": 1.0,
-            "engagementSeconds": 0.0,
-            "averageEngagementSeconds": 0.0
+            "views": 2.0,
+            "activeUsers": 2.0,
+            "engagementSeconds": 23.0,
+            "averageEngagementSeconds": 11.5
           }
         },
         {
@@ -9561,10 +9702,10 @@
         }
       ],
       "total": {
-        "views": 41.0,
-        "activeUsers": 34.0,
-        "engagementSeconds": 552.0,
-        "averageEngagementSeconds": 16.235294117647058
+        "views": 64.0,
+        "activeUsers": 54.0,
+        "engagementSeconds": 693.0,
+        "averageEngagementSeconds": 12.833333333333334
       },
       "metadata": {
         "currencyCode": "IDR",
@@ -9574,8 +9715,16 @@
     {
       "month": "All",
       "startDate": "2026-01-01",
-      "endDate": "2026-12-02",
+      "endDate": "2026-12-03",
       "articles": [
+        {
+          "wordpressId": 14032,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14036,
+          "metrics": null
+        },
         {
           "wordpressId": 14026,
           "metrics": null
@@ -9583,26 +9732,26 @@
         {
           "wordpressId": 14009,
           "metrics": {
-            "views": 5.0,
-            "activeUsers": 4.0,
+            "views": 7.0,
+            "activeUsers": 5.0,
             "engagementSeconds": 8.0,
-            "averageEngagementSeconds": 2.0
+            "averageEngagementSeconds": 1.6
           }
         },
         {
           "wordpressId": 14005,
           "metrics": {
-            "views": 6.0,
-            "activeUsers": 6.0,
-            "engagementSeconds": 52.0,
-            "averageEngagementSeconds": 8.666666666666666
+            "views": 8.0,
+            "activeUsers": 8.0,
+            "engagementSeconds": 61.0,
+            "averageEngagementSeconds": 7.625
           }
         },
         {
           "wordpressId": 14013,
           "metrics": {
-            "views": 5.0,
-            "activeUsers": 5.0,
+            "views": 6.0,
+            "activeUsers": 6.0,
             "engagementSeconds": 0.0,
             "averageEngagementSeconds": 0.0
           }
@@ -9637,10 +9786,10 @@
         {
           "wordpressId": 13972,
           "metrics": {
-            "views": 15.0,
-            "activeUsers": 11.0,
+            "views": 17.0,
+            "activeUsers": 12.0,
             "engagementSeconds": 122.0,
-            "averageEngagementSeconds": 11.090909090909092
+            "averageEngagementSeconds": 10.166666666666666
           }
         },
         {
@@ -9655,10 +9804,10 @@
         {
           "wordpressId": 13966,
           "metrics": {
-            "views": 23.0,
-            "activeUsers": 17.0,
+            "views": 24.0,
+            "activeUsers": 18.0,
             "engagementSeconds": 155.0,
-            "averageEngagementSeconds": 9.117647058823529
+            "averageEngagementSeconds": 8.61111111111111
           }
         },
         {
@@ -9682,10 +9831,10 @@
         {
           "wordpressId": 13991,
           "metrics": {
-            "views": 6.0,
-            "activeUsers": 6.0,
+            "views": 7.0,
+            "activeUsers": 7.0,
             "engagementSeconds": 8.0,
-            "averageEngagementSeconds": 1.3333333333333333
+            "averageEngagementSeconds": 1.1428571428571428
           }
         },
         {
@@ -9709,10 +9858,10 @@
         {
           "wordpressId": 13945,
           "metrics": {
-            "views": 13.0,
-            "activeUsers": 11.0,
+            "views": 14.0,
+            "activeUsers": 12.0,
             "engagementSeconds": 7.0,
-            "averageEngagementSeconds": 0.6363636363636364
+            "averageEngagementSeconds": 0.5833333333333334
           }
         },
         {
@@ -9799,10 +9948,10 @@
         {
           "wordpressId": 13890,
           "metrics": {
-            "views": 38.0,
-            "activeUsers": 30.0,
+            "views": 39.0,
+            "activeUsers": 31.0,
             "engagementSeconds": 1216.0,
-            "averageEngagementSeconds": 40.53333333333333
+            "averageEngagementSeconds": 39.225806451612904
           }
         },
         {
@@ -9826,10 +9975,10 @@
         {
           "wordpressId": 13875,
           "metrics": {
-            "views": 23.0,
-            "activeUsers": 21.0,
+            "views": 24.0,
+            "activeUsers": 22.0,
             "engagementSeconds": 616.0,
-            "averageEngagementSeconds": 29.333333333333332
+            "averageEngagementSeconds": 28.0
           }
         },
         {
@@ -9880,10 +10029,10 @@
         {
           "wordpressId": 13851,
           "metrics": {
-            "views": 45.0,
-            "activeUsers": 38.0,
-            "engagementSeconds": 819.0,
-            "averageEngagementSeconds": 21.55263157894737
+            "views": 48.0,
+            "activeUsers": 41.0,
+            "engagementSeconds": 875.0,
+            "averageEngagementSeconds": 21.341463414634145
           }
         },
         {
@@ -9916,10 +10065,10 @@
         {
           "wordpressId": 13839,
           "metrics": {
-            "views": 16.0,
-            "activeUsers": 15.0,
+            "views": 17.0,
+            "activeUsers": 16.0,
             "engagementSeconds": 45.0,
-            "averageEngagementSeconds": 3.0
+            "averageEngagementSeconds": 2.8125
           }
         },
         {
@@ -10051,10 +10200,10 @@
         {
           "wordpressId": 13736,
           "metrics": {
-            "views": 28.0,
-            "activeUsers": 22.0,
+            "views": 29.0,
+            "activeUsers": 23.0,
             "engagementSeconds": 271.0,
-            "averageEngagementSeconds": 12.318181818181818
+            "averageEngagementSeconds": 11.782608695652174
           }
         },
         {
@@ -10132,19 +10281,19 @@
         {
           "wordpressId": 13683,
           "metrics": {
-            "views": 41.0,
-            "activeUsers": 35.0,
+            "views": 42.0,
+            "activeUsers": 36.0,
             "engagementSeconds": 657.0,
-            "averageEngagementSeconds": 18.771428571428572
+            "averageEngagementSeconds": 18.25
           }
         },
         {
           "wordpressId": 13678,
           "metrics": {
-            "views": 808.0,
-            "activeUsers": 704.0,
-            "engagementSeconds": 9254.0,
-            "averageEngagementSeconds": 13.144886363636363
+            "views": 810.0,
+            "activeUsers": 705.0,
+            "engagementSeconds": 9307.0,
+            "averageEngagementSeconds": 13.201418439716312
           }
         },
         {
@@ -10465,10 +10614,10 @@
         {
           "wordpressId": 13497,
           "metrics": {
-            "views": 222.0,
-            "activeUsers": 200.0,
+            "views": 223.0,
+            "activeUsers": 201.0,
             "engagementSeconds": 3744.0,
-            "averageEngagementSeconds": 18.72
+            "averageEngagementSeconds": 18.62686567164179
           }
         },
         {
@@ -10708,10 +10857,10 @@
         {
           "wordpressId": 13195,
           "metrics": {
-            "views": 26.0,
-            "activeUsers": 20.0,
+            "views": 27.0,
+            "activeUsers": 21.0,
             "engagementSeconds": 710.0,
-            "averageEngagementSeconds": 35.5
+            "averageEngagementSeconds": 33.80952380952381
           }
         },
         {
@@ -10735,10 +10884,10 @@
         {
           "wordpressId": 13173,
           "metrics": {
-            "views": 162.0,
-            "activeUsers": 140.0,
-            "engagementSeconds": 3323.0,
-            "averageEngagementSeconds": 23.735714285714284
+            "views": 163.0,
+            "activeUsers": 141.0,
+            "engagementSeconds": 3346.0,
+            "averageEngagementSeconds": 23.73049645390071
           }
         },
         {
@@ -10779,10 +10928,10 @@
         }
       ],
       "total": {
-        "views": 4655.0,
-        "activeUsers": 3529.0,
-        "engagementSeconds": 62662.0,
-        "averageEngagementSeconds": 17.756304902238593
+        "views": 4678.0,
+        "activeUsers": 3549.0,
+        "engagementSeconds": 62803.0,
+        "averageEngagementSeconds": 17.695970695970697
       },
       "metadata": {
         "currencyCode": "IDR",
