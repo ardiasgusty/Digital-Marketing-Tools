@@ -3,7 +3,7 @@
   "year": 2026,
   "property": "367491218",
   "dateTimezone": "Asia/Jakarta",
-  "lastSyncedAt": "2026-12-06T17:08:01.449284+00:00",
+  "lastSyncedAt": "2026-12-06T23:21:58.438467+00:00",
   "months": [
     {
       "month": "2026-01",
@@ -9002,10 +9002,10 @@
         {
           "wordpressId": 14026,
           "metrics": {
-            "views": 2.0,
-            "activeUsers": 2.0,
+            "views": 3.0,
+            "activeUsers": 3.0,
             "engagementSeconds": 53.0,
-            "averageEngagementSeconds": 26.5
+            "averageEngagementSeconds": 17.666666666666668
           }
         },
         {
@@ -9038,10 +9038,10 @@
         {
           "wordpressId": 13995,
           "metrics": {
-            "views": 2.0,
-            "activeUsers": 2.0,
+            "views": 3.0,
+            "activeUsers": 3.0,
             "engagementSeconds": 1.0,
-            "averageEngagementSeconds": 0.5
+            "averageEngagementSeconds": 0.3333333333333333
           }
         },
         {
@@ -9542,7 +9542,12 @@
         },
         {
           "wordpressId": 13523,
-          "metrics": null
+          "metrics": {
+            "views": 1.0,
+            "activeUsers": 1.0,
+            "engagementSeconds": 0.0,
+            "averageEngagementSeconds": 0.0
+          }
         },
         {
           "wordpressId": 13519,
@@ -9579,7 +9584,12 @@
         },
         {
           "wordpressId": 13479,
-          "metrics": null
+          "metrics": {
+            "views": 1.0,
+            "activeUsers": 1.0,
+            "engagementSeconds": 0.0,
+            "averageEngagementSeconds": 0.0
+          }
         },
         {
           "wordpressId": 13476,
@@ -9787,10 +9797,10 @@
         }
       ],
       "total": {
-        "views": 133.0,
-        "activeUsers": 107.0,
+        "views": 137.0,
+        "activeUsers": 111.0,
         "engagementSeconds": 1856.0,
-        "averageEngagementSeconds": 17.345794392523363
+        "averageEngagementSeconds": 16.72072072072072
       },
       "metadata": {
         "currencyCode": "IDR",
@@ -9823,10 +9833,10 @@
         {
           "wordpressId": 14026,
           "metrics": {
-            "views": 2.0,
-            "activeUsers": 2.0,
+            "views": 3.0,
+            "activeUsers": 3.0,
             "engagementSeconds": 53.0,
-            "averageEngagementSeconds": 26.5
+            "averageEngagementSeconds": 17.666666666666668
           }
         },
         {
@@ -9859,10 +9869,10 @@
         {
           "wordpressId": 13995,
           "metrics": {
-            "views": 24.0,
-            "activeUsers": 13.0,
+            "views": 25.0,
+            "activeUsers": 14.0,
             "engagementSeconds": 28.0,
-            "averageEngagementSeconds": 2.1538461538461537
+            "averageEngagementSeconds": 2.0
           }
         },
         {
@@ -10624,10 +10634,10 @@
         {
           "wordpressId": 13523,
           "metrics": {
-            "views": 15.0,
-            "activeUsers": 13.0,
+            "views": 16.0,
+            "activeUsers": 14.0,
             "engagementSeconds": 67.0,
-            "averageEngagementSeconds": 5.153846153846154
+            "averageEngagementSeconds": 4.785714285714286
           }
         },
         {
@@ -10696,10 +10706,10 @@
         {
           "wordpressId": 13479,
           "metrics": {
-            "views": 25.0,
-            "activeUsers": 21.0,
+            "views": 26.0,
+            "activeUsers": 22.0,
             "engagementSeconds": 267.0,
-            "averageEngagementSeconds": 12.714285714285714
+            "averageEngagementSeconds": 12.136363636363637
           }
         },
         {
@@ -11028,10 +11038,10 @@
         }
       ],
       "total": {
-        "views": 4747.0,
-        "activeUsers": 3602.0,
+        "views": 4751.0,
+        "activeUsers": 3606.0,
         "engagementSeconds": 63966.0,
-        "averageEngagementSeconds": 17.75846751804553
+        "averageEngagementSeconds": 17.738768718801996
       },
       "metadata": {
         "currencyCode": "IDR",
