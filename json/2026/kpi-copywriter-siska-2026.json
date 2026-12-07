@@ -3,7 +3,7 @@
   "year": 2026,
   "authorId": 8,
   "authorName": "Siska Irma Diana",
-  "lastSyncedAt": "2026-12-07T08:05:17.449Z",
+  "lastSyncedAt": "2026-12-07T21:51:25.137Z",
   "holidays": [
     "2026-01-01",
     "2026-01-05",
@@ -22,6 +22,15 @@
     "2026-12-25"
   ],
   "articles": [
+    {
+      "wordpressId": 14044,
+      "authorId": 8,
+      "title": "Beli Mobil Honda Apapun Dapatkan Hadiah Brio Baru!",
+      "link": "https://www.honda-bintaro.com/beli-mobil-honda-apapun-dapatkan-hadiah-brio-baru/",
+      "publishedAt": "2026-12-05T15:45:58",
+      "modifiedAt": "2026-12-07T15:51:33",
+      "thumbnailUrl": "https://www.honda-bintaro.com/wp-content/uploads/2026/12/Beli-Mobil-Honda-Apapun-Dapatkan-Hadiah-Brio-Baru-1-240x300.webp"
+    },
     {
       "wordpressId": 14032,
       "authorId": 8,
