@@ -3,7 +3,7 @@
   "year": 2026,
   "authorId": 8,
   "authorName": "Siska Irma Diana",
-  "lastSyncedAt": "2026-12-07T21:51:25.137Z",
+  "lastSyncedAt": "2026-12-08T20:24:05.404Z",
   "holidays": [
     "2026-01-01",
     "2026-01-05",
@@ -22,6 +22,15 @@
     "2026-12-25"
   ],
   "articles": [
+    {
+      "wordpressId": 14049,
+      "authorId": 8,
+      "title": "Service Mobil Hondanya Menangkan Undian Brionya!",
+      "link": "https://www.honda-bintaro.com/service-mobil-hondanya-menangkan-undian-brionya/",
+      "publishedAt": "2026-12-07T15:10:49",
+      "modifiedAt": "2026-12-08T15:14:49",
+      "thumbnailUrl": "https://www.honda-bintaro.com/wp-content/uploads/2026/12/Service-Mobil-Hondanya-Menangkan-Undian-Brionya-240x300.webp"
+    },
     {
       "wordpressId": 14044,
       "authorId": 8,
