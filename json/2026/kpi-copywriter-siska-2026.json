@@ -3,7 +3,7 @@
   "year": 2026,
   "authorId": 8,
   "authorName": "Siska Irma Diana",
-  "lastSyncedAt": "2026-12-09T20:54:10.813Z",
+  "lastSyncedAt": "2026-12-10T06:49:37.827Z",
   "holidays": [
     "2026-01-01",
     "2026-01-05",
@@ -22,6 +22,15 @@
     "2026-12-25"
   ],
   "articles": [
+    {
+      "wordpressId": 14061,
+      "authorId": 8,
+      "title": "ECON Mode Honda: Kenali Fungsinya untuk Berkendara Lebih Efisien",
+      "link": "https://www.honda-bintaro.com/econ-mode-honda-kenali-fungsinya-untuk-berkendara-lebih-efisien/",
+      "publishedAt": "2026-12-10T11:43:20",
+      "modifiedAt": "2026-12-10T11:43:20",
+      "thumbnailUrl": "https://www.honda-bintaro.com/wp-content/uploads/2026/12/ECON-Mode-Honda-Kenali-Fungsinya-untuk-Berkendara-Lebih-Efisien-240x300.webp"
+    },
     {
       "wordpressId": 14054,
       "authorId": 8,
