@@ -3,7 +3,7 @@
   "year": 2026,
   "property": "367491218",
   "dateTimezone": "Asia/Jakarta",
-  "lastSyncedAt": "2026-12-13T17:39:46.698823+00:00",
+  "lastSyncedAt": "2026-12-14T07:55:46.499455+00:00",
   "months": [
     {
       "month": "2026-01",
@@ -9279,10 +9279,10 @@
         {
           "wordpressId": 14044,
           "metrics": {
-            "views": 10.0,
-            "activeUsers": 7.0,
+            "views": 11.0,
+            "activeUsers": 8.0,
             "engagementSeconds": 58.0,
-            "averageEngagementSeconds": 8.285714285714286
+            "averageEngagementSeconds": 7.25
           }
         },
         {
@@ -9617,8 +9617,8 @@
         {
           "wordpressId": 13796,
           "metrics": {
-            "views": 1.0,
-            "activeUsers": 1.0,
+            "views": 2.0,
+            "activeUsers": 2.0,
             "engagementSeconds": 0.0,
             "averageEngagementSeconds": 0.0
           }
@@ -10210,10 +10210,10 @@
         }
       ],
       "total": {
-        "views": 323.0,
-        "activeUsers": 240.0,
+        "views": 325.0,
+        "activeUsers": 242.0,
         "engagementSeconds": 6512.0,
-        "averageEngagementSeconds": 27.133333333333333
+        "averageEngagementSeconds": 26.90909090909091
       },
       "metadata": {
         "currencyCode": "IDR",
@@ -10259,10 +10259,10 @@
         {
           "wordpressId": 14044,
           "metrics": {
-            "views": 10.0,
-            "activeUsers": 7.0,
+            "views": 11.0,
+            "activeUsers": 8.0,
             "engagementSeconds": 58.0,
-            "averageEngagementSeconds": 8.285714285714286
+            "averageEngagementSeconds": 7.25
           }
         },
         {
@@ -10682,10 +10682,10 @@
         {
           "wordpressId": 13796,
           "metrics": {
-            "views": 13.0,
-            "activeUsers": 11.0,
+            "views": 14.0,
+            "activeUsers": 12.0,
             "engagementSeconds": 19.0,
-            "averageEngagementSeconds": 1.7272727272727273
+            "averageEngagementSeconds": 1.5833333333333333
           }
         },
         {
@@ -11500,10 +11500,10 @@
         }
       ],
       "total": {
-        "views": 4937.0,
-        "activeUsers": 3735.0,
+        "views": 4939.0,
+        "activeUsers": 3737.0,
         "engagementSeconds": 68622.0,
-        "averageEngagementSeconds": 18.37269076305221
+        "averageEngagementSeconds": 18.362857907412362
       },
       "metadata": {
         "currencyCode": "IDR",
