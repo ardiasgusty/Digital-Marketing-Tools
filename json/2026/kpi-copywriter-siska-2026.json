@@ -3,7 +3,7 @@
   "year": 2026,
   "authorId": 8,
   "authorName": "Siska Irma Diana",
-  "lastSyncedAt": "2026-12-10T09:33:25.532Z",
+  "lastSyncedAt": "2026-12-17T09:46:21.018Z",
   "holidays": [
     "2026-01-01",
     "2026-01-05",
@@ -22,6 +22,24 @@
     "2026-12-25"
   ],
   "articles": [
+    {
+      "wordpressId": 14072,
+      "authorId": 8,
+      "title": "Promo Honda Brio Terbaru: Pilihan Paket Pembelian Honda Brio S CVT",
+      "link": "https://www.honda-bintaro.com/promo-honda-brio-terbaru-pilihan-paket-pembelian-honda-brio-s-cvt/",
+      "publishedAt": "2026-12-17T14:30:51",
+      "modifiedAt": "2026-12-17T14:30:51",
+      "thumbnailUrl": "https://www.honda-bintaro.com/wp-content/uploads/2026/12/Promo-Honda-Brio-Terbaru-Pilihan-Paket-Pembelian-Honda-Brio-S-CVT-240x300.webp"
+    },
+    {
+      "wordpressId": 14076,
+      "authorId": 8,
+      "title": "Promo Honda Brio Terbaru: Pilihan Paket Pembelian Honda Brio E CVT",
+      "link": "https://www.honda-bintaro.com/promo-honda-brio-terbaru-pilihan-paket-pembelian-honda-brio-e-cvt/",
+      "publishedAt": "2026-12-16T14:44:31",
+      "modifiedAt": "2026-12-17T14:54:20",
+      "thumbnailUrl": "https://www.honda-bintaro.com/wp-content/uploads/2026/12/Promo-Honda-Brio-Terbaru-Pilihan-Paket-Pembelian-Honda-Brio-E-CVT-240x300.webp"
+    },
     {
       "wordpressId": 14061,
       "authorId": 8,
