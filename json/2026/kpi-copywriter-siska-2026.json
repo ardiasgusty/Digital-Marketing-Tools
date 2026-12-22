@@ -3,7 +3,7 @@
   "year": 2026,
   "authorId": 8,
   "authorName": "Siska Irma Diana",
-  "lastSyncedAt": "2026-12-17T09:46:21.018Z",
+  "lastSyncedAt": "2026-12-22T00:32:45.583Z",
   "holidays": [
     "2026-01-01",
     "2026-01-05",
@@ -22,6 +22,15 @@
     "2026-12-25"
   ],
   "articles": [
+    {
+      "wordpressId": 14089,
+      "authorId": 8,
+      "title": "Honda Cetak Rekor Penghargaan Terbanyak di Car and Driver 10Best",
+      "link": "https://www.honda-bintaro.com/honda-cetak-rekor-penghargaan-terbanyak-di-car-and-driver-10best/",
+      "publishedAt": "2026-12-21T15:39:54",
+      "modifiedAt": "2026-12-21T15:39:54",
+      "thumbnailUrl": "https://www.honda-bintaro.com/wp-content/uploads/2026/12/Honda-Cetak-Rekor-Penghargaan-Terbanyak-di-Car-and-Driver-10Best-240x300.webp"
+    },
     {
       "wordpressId": 14072,
       "authorId": 8,
