@@ -5,8 +5,8 @@
   "searchType": "web",
   "dateTimezone": "America/Los_Angeles",
   "dataState": "final",
-  "latestFinalDate": "2026-12-26",
-  "lastSyncedAt": "2026-12-27T23:50:57.649169+00:00",
+  "latestFinalDate": "2026-12-27",
+  "lastSyncedAt": "2026-12-29T01:52:17.466154+00:00",
   "months": [
     {
       "month": "2026-01",
@@ -12998,7 +12998,7 @@
     {
       "month": "2026-12",
       "startDate": "2026-12-01",
-      "endDate": "2026-12-26",
+      "endDate": "2026-12-27",
       "articles": [
         {
           "wordpressId": 14089,
@@ -13017,9 +13017,9 @@
           "matchedPage": "https://www.honda-bintaro.com/promo-honda-brio-terbaru-pilihan-paket-pembelian-honda-brio-s-cvt/",
           "metrics": {
             "clicks": 1,
-            "impressions": 31,
-            "ctr": 0.03225806451612903,
-            "position": 9.709677419354838
+            "impressions": 33,
+            "ctr": 0.030303030303030304,
+            "position": 9.424242424242424
           }
         },
         {
@@ -13028,9 +13028,9 @@
           "matchedPage": "https://www.honda-bintaro.com/promo-honda-brio-terbaru-pilihan-paket-pembelian-honda-brio-e-cvt/",
           "metrics": {
             "clicks": 0,
-            "impressions": 52,
+            "impressions": 56,
             "ctr": 0.0,
-            "position": 5.326923076923077
+            "position": 5.25
           }
         },
         {
@@ -13038,10 +13038,10 @@
           "link": "https://www.honda-bintaro.com/econ-mode-honda-kenali-fungsinya-untuk-berkendara-lebih-efisien/",
           "matchedPage": "https://www.honda-bintaro.com/econ-mode-honda-kenali-fungsinya-untuk-berkendara-lebih-efisien/",
           "metrics": {
-            "clicks": 0,
-            "impressions": 333,
-            "ctr": 0.0,
-            "position": 7.036036036036036
+            "clicks": 1,
+            "impressions": 356,
+            "ctr": 0.0028089887640449437,
+            "position": 7.030898876404494
           }
         },
         {
@@ -13050,9 +13050,9 @@
           "matchedPage": "https://www.honda-bintaro.com/bersihkan-mesin-dan-body-mobil-sekaligus-hanya-rp200-ribu/",
           "metrics": {
             "clicks": 4,
-            "impressions": 64,
-            "ctr": 0.0625,
-            "position": 4.25
+            "impressions": 68,
+            "ctr": 0.058823529411764705,
+            "position": 4.411764705882353
           }
         },
         {
@@ -13061,9 +13061,9 @@
           "matchedPage": "https://www.honda-bintaro.com/promo-service-honda-kendaraan-kembali-prima-di-akhir-tahun/",
           "metrics": {
             "clicks": 3,
-            "impressions": 118,
-            "ctr": 0.025423728813559324,
-            "position": 7.228813559322034
+            "impressions": 124,
+            "ctr": 0.024193548387096774,
+            "position": 7.241935483870968
           }
         },
         {
@@ -13083,9 +13083,9 @@
           "matchedPage": "https://www.honda-bintaro.com/beli-mobil-honda-apapun-dapatkan-hadiah-brio-baru/",
           "metrics": {
             "clicks": 0,
-            "impressions": 59,
+            "impressions": 62,
             "ctr": 0.0,
-            "position": 4.9491525423728815
+            "position": 5.032258064516129
           }
         },
         {
@@ -13094,9 +13094,9 @@
           "matchedPage": "https://www.honda-bintaro.com/jangan-lupa-service-menyeluruh-jelang-libur-nataru-2027/",
           "metrics": {
             "clicks": 2,
-            "impressions": 55,
-            "ctr": 0.03636363636363636,
-            "position": 6.545454545454546
+            "impressions": 60,
+            "ctr": 0.03333333333333333,
+            "position": 6.333333333333333
           }
         },
         {
@@ -13105,9 +13105,9 @@
           "matchedPage": "https://www.honda-bintaro.com/mudah-dan-praktis-begini-cara-cek-harga-sparepart-honda/",
           "metrics": {
             "clicks": 10,
-            "impressions": 167,
-            "ctr": 0.059880239520958084,
-            "position": 7
+            "impressions": 168,
+            "ctr": 0.05952380952380952,
+            "position": 7.023809523809524
           }
         },
         {
@@ -13160,9 +13160,9 @@
           "matchedPage": "https://www.honda-bintaro.com/lebih-praktis-booking-service-honda-bisa-langsung-melalui-website/",
           "metrics": {
             "clicks": 2,
-            "impressions": 57,
-            "ctr": 0.03508771929824561,
-            "position": 8.175438596491228
+            "impressions": 60,
+            "ctr": 0.03333333333333333,
+            "position": 8.166666666666668
           }
         },
         {
@@ -13171,9 +13171,9 @@
           "matchedPage": "https://www.honda-bintaro.com/dua-hybrid-honda-borong-penghargaan-gridoto-award-2026/",
           "metrics": {
             "clicks": 0,
-            "impressions": 29,
+            "impressions": 31,
             "ctr": 0.0,
-            "position": 8.413793103448276
+            "position": 8.387096774193548
           }
         },
         {
@@ -13182,9 +13182,9 @@
           "matchedPage": "https://www.honda-bintaro.com/mengapa-honda-bintaro-layak-menjadi-dealer-pilihan-anda/",
           "metrics": {
             "clicks": 0,
-            "impressions": 68,
+            "impressions": 69,
             "ctr": 0.0,
-            "position": 12.573529411764707
+            "position": 12.405797101449275
           }
         },
         {
@@ -13215,9 +13215,9 @@
           "matchedPage": "https://www.honda-bintaro.com/pilihan-paket-kredit-honda-brio-satya/",
           "metrics": {
             "clicks": 2,
-            "impressions": 1013,
-            "ctr": 0.0019743336623889436,
-            "position": 3.7897334649555776
+            "impressions": 1086,
+            "ctr": 0.001841620626151013,
+            "position": 3.7550644567219154
           }
         },
         {
@@ -13226,9 +13226,9 @@
           "matchedPage": "https://www.honda-bintaro.com/raih-keuntungan-honda-special-deals-november-2026/",
           "metrics": {
             "clicks": 1,
-            "impressions": 23,
-            "ctr": 0.043478260869565216,
-            "position": 6.565217391304348
+            "impressions": 24,
+            "ctr": 0.041666666666666664,
+            "position": 6.333333333333333
           }
         },
         {
@@ -13259,9 +13259,9 @@
           "matchedPage": "https://www.honda-bintaro.com/service-honda-banyak-manfaat-bisa-dapat-honda-brio/",
           "metrics": {
             "clicks": 0,
-            "impressions": 30,
+            "impressions": 31,
             "ctr": 0.0,
-            "position": 9.866666666666667
+            "position": 9.774193548387096
           }
         },
         {
@@ -13303,9 +13303,9 @@
           "matchedPage": "https://www.honda-bintaro.com/ini-deretan-unit-test-drive-di-honda-bintaro/",
           "metrics": {
             "clicks": 0,
-            "impressions": 107,
+            "impressions": 112,
             "ctr": 0.0,
-            "position": 7.831775700934579
+            "position": 7.785714285714286
           }
         },
         {
@@ -13314,9 +13314,9 @@
           "matchedPage": "https://www.honda-bintaro.com/waktu-yang-tepat-untuk-melakukan-spooring-balancing/",
           "metrics": {
             "clicks": 0,
-            "impressions": 154,
+            "impressions": 163,
             "ctr": 0.0,
-            "position": 11.188311688311689
+            "position": 11.012269938650308
           }
         },
         {
@@ -13358,9 +13358,9 @@
           "matchedPage": "https://www.honda-bintaro.com/cegah-overheat-begini-cara-merawat-radiator-mobil-agar-awet/",
           "metrics": {
             "clicks": 0,
-            "impressions": 28,
+            "impressions": 29,
             "ctr": 0.0,
-            "position": 13.214285714285714
+            "position": 12.862068965517242
           }
         },
         {
@@ -13380,9 +13380,9 @@
           "matchedPage": "https://www.honda-bintaro.com/kenali-masalah-dan-penanganan-catalytic-converter/",
           "metrics": {
             "clicks": 0,
-            "impressions": 1490,
+            "impressions": 1496,
             "ctr": 0.0,
-            "position": 7.785234899328859
+            "position": 7.7727272727272725
           }
         },
         {
@@ -13391,9 +13391,9 @@
           "matchedPage": "https://www.honda-bintaro.com/throttle-body-mobil-fungsi-dan-cara-kerja/",
           "metrics": {
             "clicks": 2,
-            "impressions": 1262,
-            "ctr": 0.001584786053882726,
-            "position": 5.089540412044374
+            "impressions": 1288,
+            "ctr": 0.0015527950310559005,
+            "position": 5.0854037267080745
           }
         },
         {
@@ -13402,9 +13402,9 @@
           "matchedPage": "https://www.honda-bintaro.com/service-mobil-120-000-km-ini-komponen-yang-wajib-diperiksa/",
           "metrics": {
             "clicks": 17,
-            "impressions": 317,
-            "ctr": 0.05362776025236593,
-            "position": 5.558359621451104
+            "impressions": 326,
+            "ctr": 0.05214723926380368,
+            "position": 5.4969325153374236
           }
         },
         {
@@ -13413,9 +13413,9 @@
           "matchedPage": "https://www.honda-bintaro.com/baret-pada-mobil-kenali-layanan-body-paint-honda-bintaro/",
           "metrics": {
             "clicks": 2,
-            "impressions": 24,
-            "ctr": 0.08333333333333333,
-            "position": 6.541666666666667
+            "impressions": 25,
+            "ctr": 0.08,
+            "position": 6.6
           }
         },
         {
@@ -13424,9 +13424,9 @@
           "matchedPage": "https://www.honda-bintaro.com/bunyi-aneh-di-kolong-mobil-atasi-masalah-kaki-kaki-di-honda-bintaro/",
           "metrics": {
             "clicks": 0,
-            "impressions": 37,
+            "impressions": 39,
             "ctr": 0.0,
-            "position": 7.162162162162162
+            "position": 7.256410256410256
           }
         },
         {
@@ -13435,9 +13435,9 @@
           "matchedPage": "https://www.honda-bintaro.com/nikmati-keuntungan-honda-flexi-pay-cicilan-mulai-rp-1-jutaan/",
           "metrics": {
             "clicks": 0,
-            "impressions": 109,
+            "impressions": 113,
             "ctr": 0.0,
-            "position": 6.935779816513762
+            "position": 6.867256637168142
           }
         },
         {
@@ -13468,9 +13468,9 @@
           "matchedPage": "https://www.honda-bintaro.com/jangan-tunggu-rusak-pentingnya-servis-berkala-untuk-mobil-anda/",
           "metrics": {
             "clicks": 0,
-            "impressions": 20,
+            "impressions": 21,
             "ctr": 0.0,
-            "position": 13.6
+            "position": 14.047619047619047
           }
         },
         {
@@ -13479,9 +13479,9 @@
           "matchedPage": "https://www.honda-bintaro.com/3-kesalahan-sepele-yang-bikin-aki-mobil-cepat-tekor/",
           "metrics": {
             "clicks": 0,
-            "impressions": 30,
+            "impressions": 32,
             "ctr": 0.0,
-            "position": 7.733333333333333
+            "position": 7.4375
           }
         },
         {
@@ -13500,10 +13500,10 @@
           "link": "https://www.honda-bintaro.com/begini-cara-menggunakan-dongkrak-di-honda-brio/",
           "matchedPage": "https://www.honda-bintaro.com/begini-cara-menggunakan-dongkrak-di-honda-brio/",
           "metrics": {
-            "clicks": 16,
-            "impressions": 1093,
-            "ctr": 0.01463860933211345,
-            "position": 5.860933211344922
+            "clicks": 17,
+            "impressions": 1141,
+            "ctr": 0.014899211218229623,
+            "position": 5.856266432953549
           }
         },
         {
@@ -13512,9 +13512,9 @@
           "matchedPage": "https://www.honda-bintaro.com/affordable-1st-family-car-diraih-honda-brio-satya-s-cvt/",
           "metrics": {
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 6,
             "ctr": 0.0,
-            "position": 16.8
+            "position": 15.666666666666666
           }
         },
         {
@@ -13523,9 +13523,9 @@
           "matchedPage": "https://www.honda-bintaro.com/penjualan-menggeliat-dealer-honda-kian-menjamur-di-daerah/",
           "metrics": {
             "clicks": 0,
-            "impressions": 8,
+            "impressions": 9,
             "ctr": 0.0,
-            "position": 9.375
+            "position": 9.222222222222221
           }
         },
         {
@@ -13534,9 +13534,9 @@
           "matchedPage": "https://www.honda-bintaro.com/tiga-gelar-utama-diraih-honda-melalui-indycar-series-2026/",
           "metrics": {
             "clicks": 0,
-            "impressions": 17,
+            "impressions": 19,
             "ctr": 0.0,
-            "position": 7
+            "position": 6.894736842105263
           }
         },
         {
@@ -13545,9 +13545,9 @@
           "matchedPage": "https://www.honda-bintaro.com/honda-gelar-honda-culture-indonesia-hci-night-meet-up/",
           "metrics": {
             "clicks": 0,
-            "impressions": 23,
+            "impressions": 24,
             "ctr": 0.0,
-            "position": 10.043478260869565
+            "position": 9.833333333333334
           }
         },
         {
@@ -13556,9 +13556,9 @@
           "matchedPage": "https://www.honda-bintaro.com/mengenal-fitur-rain-sensor-pada-mobil-honda/",
           "metrics": {
             "clicks": 0,
-            "impressions": 83,
+            "impressions": 85,
             "ctr": 0.0,
-            "position": 5.819277108433735
+            "position": 5.776470588235294
           }
         },
         {
@@ -13567,9 +13567,9 @@
           "matchedPage": "https://www.honda-bintaro.com/tips-mengatasi-keluhan-listrik-statis-pada-mobil/",
           "metrics": {
             "clicks": 0,
-            "impressions": 33,
+            "impressions": 34,
             "ctr": 0.0,
-            "position": 7.2727272727272725
+            "position": 7.264705882352941
           }
         },
         {
@@ -13578,9 +13578,9 @@
           "matchedPage": "https://www.honda-bintaro.com/rahasia-mobil-usia-15-tahun-ke-atas-tetap-prima/",
           "metrics": {
             "clicks": 1,
-            "impressions": 67,
-            "ctr": 0.014925373134328358,
-            "position": 7.08955223880597
+            "impressions": 69,
+            "ctr": 0.014492753623188406,
+            "position": 7.072463768115942
           }
         },
         {
@@ -13589,9 +13589,9 @@
           "matchedPage": "https://www.honda-bintaro.com/promo-spesial-honda-hr-v-dp-mulai-78-jutaan/",
           "metrics": {
             "clicks": 0,
-            "impressions": 55,
+            "impressions": 61,
             "ctr": 0.0,
-            "position": 12.836363636363636
+            "position": 11.852459016393443
           }
         },
         {
@@ -13600,9 +13600,9 @@
           "matchedPage": "https://www.honda-bintaro.com/dilema-memilih-mobil-konvensional-atau-hybrid/",
           "metrics": {
             "clicks": 1,
-            "impressions": 32,
-            "ctr": 0.03125,
-            "position": 7.15625
+            "impressions": 33,
+            "ctr": 0.030303030303030304,
+            "position": 7.181818181818182
           }
         },
         {
@@ -13611,9 +13611,9 @@
           "matchedPage": "https://www.honda-bintaro.com/lakukan-ini-saat-terjadi-percikan-api-pada-kap-mobil/",
           "metrics": {
             "clicks": 0,
-            "impressions": 87,
+            "impressions": 91,
             "ctr": 0.0,
-            "position": 5.011494252873563
+            "position": 4.989010989010989
           }
         },
         {
@@ -13633,9 +13633,9 @@
           "matchedPage": "https://www.honda-bintaro.com/mengenal-program-cop-untuk-pembelian-honda-step-wgn-ehev/",
           "metrics": {
             "clicks": 0,
-            "impressions": 226,
+            "impressions": 231,
             "ctr": 0.0,
-            "position": 8.517699115044248
+            "position": 8.545454545454547
           }
         },
         {
@@ -13688,9 +13688,9 @@
           "matchedPage": "https://www.honda-bintaro.com/regenerasi-pembalap-muda-hri-berlanjut-ananda-zayn-neymar-debut-di-mfos-2026/",
           "metrics": {
             "clicks": 1,
-            "impressions": 28,
-            "ctr": 0.03571428571428571,
-            "position": 8.607142857142858
+            "impressions": 29,
+            "ctr": 0.034482758620689655,
+            "position": 8.344827586206897
           }
         },
         {
@@ -13793,9 +13793,9 @@
           "matchedPage": "https://www.honda-bintaro.com/honda-konsisten-perluas-jaringan-layanan-di-indonesia/",
           "metrics": {
             "clicks": 0,
-            "impressions": 1,
+            "impressions": 2,
             "ctr": 0.0,
-            "position": 6
+            "position": 6.5
           }
         },
         {
@@ -13804,9 +13804,9 @@
           "matchedPage": "https://www.honda-bintaro.com/kegunaan-fitur-paddle-shift-di-honda-wr-v/",
           "metrics": {
             "clicks": 6,
-            "impressions": 227,
-            "ctr": 0.02643171806167401,
-            "position": 4.590308370044053
+            "impressions": 235,
+            "ctr": 0.02553191489361702,
+            "position": 4.591489361702127
           }
         },
         {
@@ -13815,9 +13815,9 @@
           "matchedPage": "https://www.honda-bintaro.com/pilihan-mobil-hybrid-honda-berkapasitas-7-penumpang/",
           "metrics": {
             "clicks": 2,
-            "impressions": 269,
-            "ctr": 0.007434944237918215,
-            "position": 3.6059479553903344
+            "impressions": 279,
+            "ctr": 0.007168458781362007,
+            "position": 3.6810035842293907
           }
         },
         {
@@ -13859,9 +13859,9 @@
           "matchedPage": "https://www.honda-bintaro.com/honda-brio-mobil-mungil-dengan-fitur-menarik/",
           "metrics": {
             "clicks": 0,
-            "impressions": 96,
+            "impressions": 98,
             "ctr": 0.0,
-            "position": 10.40625
+            "position": 10.744897959183673
           }
         },
         {
@@ -13969,9 +13969,9 @@
           "matchedPage": "https://www.honda-bintaro.com/tiga-penghargaan-honda-di-otomotif-award-2026/",
           "metrics": {
             "clicks": 0,
-            "impressions": 31,
+            "impressions": 34,
             "ctr": 0.0,
-            "position": 6.258064516129032
+            "position": 6.352941176470588
           }
         },
         {
@@ -13980,9 +13980,9 @@
           "matchedPage": "https://www.honda-bintaro.com/honda-brio-satya-solusi-mobil-pertama-dengan-skema-pembayaran-fleksibel/",
           "metrics": {
             "clicks": 1,
-            "impressions": 7862,
-            "ctr": 0.0001271940981938438,
-            "position": 1.8341388959552276
+            "impressions": 8035,
+            "ctr": 0.00012445550715619165,
+            "position": 1.857000622277536
           }
         },
         {
@@ -14102,9 +14102,9 @@
           "matchedPage": "https://www.honda-bintaro.com/tips-servis-mobil-lebih-cepat-dan-praktis-di-bengkel-resmi/",
           "metrics": {
             "clicks": 0,
-            "impressions": 205,
+            "impressions": 212,
             "ctr": 0.0,
-            "position": 10.829268292682928
+            "position": 10.773584905660377
           }
         },
         {
@@ -14113,9 +14113,9 @@
           "matchedPage": "https://www.honda-bintaro.com/rekomendasi-mobil-honda-untuk-pekerja-gaji-umr/",
           "metrics": {
             "clicks": 0,
-            "impressions": 62,
+            "impressions": 64,
             "ctr": 0.0,
-            "position": 6.629032258064516
+            "position": 6.71875
           }
         },
         {
@@ -14130,9 +14130,9 @@
           "matchedPage": "https://www.honda-bintaro.com/extra-cashback-5-juta-untung-dari-awal-punya-honda-brio/",
           "metrics": {
             "clicks": 1,
-            "impressions": 66,
-            "ctr": 0.015151515151515152,
-            "position": 5.696969696969697
+            "impressions": 71,
+            "ctr": 0.014084507042253521,
+            "position": 5.676056338028169
           }
         },
         {
@@ -14164,9 +14164,9 @@
           "matchedPage": "https://www.honda-bintaro.com/biaya-perbaikan-cvt-mahal-cegah-dari-sekarang-dengan-cara-ini/",
           "metrics": {
             "clicks": 0,
-            "impressions": 119,
+            "impressions": 122,
             "ctr": 0.0,
-            "position": 7.428571428571429
+            "position": 7.672131147540983
           }
         },
         {
@@ -14175,9 +14175,9 @@
           "matchedPage": "https://www.honda-bintaro.com/kenapa-transmisi-cvt-cepat-rusak-ini-kesalahan-yang-sering-diabaikan/",
           "metrics": {
             "clicks": 1,
-            "impressions": 259,
-            "ctr": 0.003861003861003861,
-            "position": 6.552123552123552
+            "impressions": 271,
+            "ctr": 0.0036900369003690036,
+            "position": 6.487084870848708
           }
         },
         {
@@ -14186,9 +14186,9 @@
           "matchedPage": "https://www.honda-bintaro.com/perbedaan-honda-brio-satya-s-cvt-dan-e-special-edition-cvt/",
           "metrics": {
             "clicks": 7,
-            "impressions": 1758,
-            "ctr": 0.003981797497155859,
-            "position": 8.143344709897612
+            "impressions": 1788,
+            "ctr": 0.0039149888143176735,
+            "position": 8.166107382550337
           }
         },
         {
@@ -14197,9 +14197,9 @@
           "matchedPage": "https://www.honda-bintaro.com/serah-terima-honda-brio-pemenang-program-undian-maret-2026/",
           "metrics": {
             "clicks": 0,
-            "impressions": 24,
+            "impressions": 25,
             "ctr": 0.0,
-            "position": 8.875
+            "position": 8.6
           }
         },
         {
@@ -14220,9 +14220,9 @@
           "matchedPage": "https://www.honda-bintaro.com/cara-mengikuti-program-undian-honda-brio/",
           "metrics": {
             "clicks": 11,
-            "impressions": 275,
-            "ctr": 0.04,
-            "position": 6.0181818181818185
+            "impressions": 286,
+            "ctr": 0.038461538461538464,
+            "position": 6.160839160839161
           }
         },
         {
@@ -14231,9 +14231,9 @@
           "matchedPage": "https://www.honda-bintaro.com/promo-honda-april-2026-honda-baru-di-garasi-hadiah-brio-menanti/",
           "metrics": {
             "clicks": 0,
-            "impressions": 113,
+            "impressions": 118,
             "ctr": 0.0,
-            "position": 7.486725663716814
+            "position": 7.491525423728813
           }
         },
         {
@@ -14242,9 +14242,9 @@
           "matchedPage": "https://www.honda-bintaro.com/promo-service-terbaru-service-rutin-hari-ini-hadiah-brio-menanti/",
           "metrics": {
             "clicks": 1,
-            "impressions": 9,
-            "ctr": 0.1111111111111111,
-            "position": 10.222222222222221
+            "impressions": 10,
+            "ctr": 0.1,
+            "position": 9.8
           }
         },
         {
@@ -14264,9 +14264,9 @@
           "matchedPage": "https://www.honda-bintaro.com/tips-merawat-transmisi-cvt-mobil-honda/",
           "metrics": {
             "clicks": 0,
-            "impressions": 33,
+            "impressions": 34,
             "ctr": 0.0,
-            "position": 9.696969696969697
+            "position": 9.588235294117647
           }
         },
         {
@@ -14325,9 +14325,9 @@
           "matchedPage": "https://www.honda-bintaro.com/honda-brio-raih-best-city-car-dan-best-local-content-car/",
           "metrics": {
             "clicks": 0,
-            "impressions": 78,
+            "impressions": 81,
             "ctr": 0.0,
-            "position": 7.923076923076923
+            "position": 7.814814814814815
           }
         },
         {
@@ -14424,9 +14424,9 @@
           "matchedPage": "https://www.honda-bintaro.com/tips-merawat-baterai-hybrid-mobil-honda/",
           "metrics": {
             "clicks": 1,
-            "impressions": 89,
-            "ctr": 0.011235955056179775,
-            "position": 6.842696629213483
+            "impressions": 91,
+            "ctr": 0.01098901098901099,
+            "position": 6.824175824175824
           }
         },
         {
@@ -14446,9 +14446,9 @@
           "matchedPage": "https://www.honda-bintaro.com/honda-prelude-resmi-dipasarkan-di-indonesia/",
           "metrics": {
             "clicks": 0,
-            "impressions": 1527,
+            "impressions": 1540,
             "ctr": 0.0,
-            "position": 2.60445317616241
+            "position": 2.6467532467532466
           }
         },
         {
@@ -14457,9 +14457,9 @@
           "matchedPage": "https://www.honda-bintaro.com/begini-alur-klaim-asuransi-di-honda-bintaro/",
           "metrics": {
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 4,
             "ctr": 0.0,
-            "position": 5.666666666666667
+            "position": 5.5
           }
         },
         {
@@ -14479,9 +14479,9 @@
           "matchedPage": "https://www.honda-bintaro.com/pembaruan-desain-logo-h-pada-mobil-honda/",
           "metrics": {
             "clicks": 0,
-            "impressions": 194,
+            "impressions": 195,
             "ctr": 0.0,
-            "position": 3.149484536082474
+            "position": 3.1846153846153844
           }
         },
         {
@@ -14490,9 +14490,9 @@
           "matchedPage": "https://www.honda-bintaro.com/deal-sekarang-beli-mobil-honda-apapun-dapat-tambahan-honda-brio/",
           "metrics": {
             "clicks": 0,
-            "impressions": 71,
+            "impressions": 72,
             "ctr": 0.0,
-            "position": 9.830985915492958
+            "position": 9.847222222222221
           }
         },
         {
@@ -14501,9 +14501,9 @@
           "matchedPage": "https://www.honda-bintaro.com/beli-mobil-baru-makin-untung-promo-honda-januari-2026/",
           "metrics": {
             "clicks": 0,
-            "impressions": 498,
+            "impressions": 523,
             "ctr": 0.0,
-            "position": 4.877510040160642
+            "position": 4.94263862332696
           }
         },
         {
@@ -14512,9 +14512,9 @@
           "matchedPage": "https://www.honda-bintaro.com/service-anti-baper-service-mobil-honda-bisa-dapat-brio/",
           "metrics": {
             "clicks": 1,
-            "impressions": 30,
-            "ctr": 0.03333333333333333,
-            "position": 6.3
+            "impressions": 31,
+            "ctr": 0.03225806451612903,
+            "position": 6.354838709677419
           }
         },
         {
@@ -14523,9 +14523,9 @@
           "matchedPage": "https://www.honda-bintaro.com/cara-membuka-pintu-mobil-dengan-kunci-integrasi/",
           "metrics": {
             "clicks": 9,
-            "impressions": 1228,
-            "ctr": 0.007328990228013029,
-            "position": 5.0814332247557
+            "impressions": 1269,
+            "ctr": 0.0070921985815602835,
+            "position": 5.029156816390859
           }
         },
         {
