@@ -3,13 +3,21 @@
   "year": 2026,
   "property": "367491218",
   "dateTimezone": "Asia/Jakarta",
-  "lastSyncedAt": "2026-12-29T01:54:13.652816+00:00",
+  "lastSyncedAt": "2026-12-29T09:35:17.173298+00:00",
   "months": [
     {
       "month": "2026-01",
       "startDate": "2026-01-01",
       "endDate": "2026-01-31",
       "articles": [
+        {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
         {
           "wordpressId": 14089,
           "metrics": null
@@ -667,6 +675,14 @@
       "startDate": "2026-02-01",
       "endDate": "2026-02-28",
       "articles": [
+        {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
         {
           "wordpressId": 14089,
           "metrics": null
@@ -1375,6 +1391,14 @@
       "endDate": "2026-03-31",
       "articles": [
         {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
+        {
           "wordpressId": 14089,
           "metrics": null
         },
@@ -2076,6 +2100,14 @@
       "startDate": "2026-04-01",
       "endDate": "2026-04-30",
       "articles": [
+        {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
         {
           "wordpressId": 14089,
           "metrics": null
@@ -2808,6 +2840,14 @@
       "startDate": "2026-05-01",
       "endDate": "2026-05-31",
       "articles": [
+        {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
         {
           "wordpressId": 14089,
           "metrics": null
@@ -3625,6 +3665,14 @@
       "startDate": "2026-06-01",
       "endDate": "2026-06-30",
       "articles": [
+        {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
         {
           "wordpressId": 14089,
           "metrics": null
@@ -4482,6 +4530,14 @@
       "startDate": "2026-07-01",
       "endDate": "2026-07-31",
       "articles": [
+        {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
         {
           "wordpressId": 14089,
           "metrics": null
@@ -5354,6 +5410,14 @@
       "startDate": "2026-08-01",
       "endDate": "2026-08-31",
       "articles": [
+        {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
         {
           "wordpressId": 14089,
           "metrics": null
@@ -6241,6 +6305,14 @@
       "startDate": "2026-09-01",
       "endDate": "2026-09-30",
       "articles": [
+        {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
         {
           "wordpressId": 14089,
           "metrics": null
@@ -7173,6 +7245,14 @@
       "startDate": "2026-10-01",
       "endDate": "2026-10-31",
       "articles": [
+        {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
         {
           "wordpressId": 14089,
           "metrics": null
@@ -8200,6 +8280,14 @@
       "startDate": "2026-11-01",
       "endDate": "2026-11-30",
       "articles": [
+        {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
         {
           "wordpressId": 14089,
           "metrics": null
@@ -9378,6 +9466,14 @@
       "endDate": "2026-12-28",
       "articles": [
         {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
+        {
           "wordpressId": 14089,
           "metrics": {
             "views": 8.0,
@@ -10549,6 +10645,14 @@
       "startDate": "2026-01-01",
       "endDate": "2026-12-28",
       "articles": [
+        {
+          "wordpressId": 14096,
+          "metrics": null
+        },
+        {
+          "wordpressId": 14100,
+          "metrics": null
+        },
         {
           "wordpressId": 14089,
           "metrics": {
