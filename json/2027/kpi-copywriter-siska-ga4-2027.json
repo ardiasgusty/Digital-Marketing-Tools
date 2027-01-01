@@ -3,6 +3,29 @@
   "year": 2027,
   "property": "367491218",
   "dateTimezone": "Asia/Jakarta",
-  "lastSyncedAt": "2026-12-31T18:43:23.749843+00:00",
-  "months": []
+  "lastSyncedAt": "2027-01-01T22:44:22.002510+00:00",
+  "months": [
+    {
+      "month": "2027-01",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "articles": [],
+      "total": null,
+      "metadata": {
+        "currencyCode": "IDR",
+        "timeZone": "Asia/Jakarta"
+      }
+    },
+    {
+      "month": "All",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "articles": [],
+      "total": null,
+      "metadata": {
+        "currencyCode": "IDR",
+        "timeZone": "Asia/Jakarta"
+      }
+    }
+  ]
 }
