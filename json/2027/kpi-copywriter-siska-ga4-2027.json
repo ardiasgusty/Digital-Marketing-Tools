@@ -3,13 +3,18 @@
   "year": 2027,
   "property": "367491218",
   "dateTimezone": "Asia/Jakarta",
-  "lastSyncedAt": "2027-01-01T22:44:22.002510+00:00",
+  "lastSyncedAt": "2027-01-02T11:28:05.339938+00:00",
   "months": [
     {
       "month": "2027-01",
       "startDate": "2027-01-01",
       "endDate": "2027-01-01",
-      "articles": [],
+      "articles": [
+        {
+          "wordpressId": 14114,
+          "metrics": null
+        }
+      ],
       "total": null,
       "metadata": {
         "currencyCode": "IDR",
@@ -20,7 +25,12 @@
       "month": "All",
       "startDate": "2027-01-01",
       "endDate": "2027-01-01",
-      "articles": [],
+      "articles": [
+        {
+          "wordpressId": 14114,
+          "metrics": null
+        }
+      ],
       "total": null,
       "metadata": {
         "currencyCode": "IDR",

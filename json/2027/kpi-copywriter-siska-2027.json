@@ -3,7 +3,17 @@
   "year": 2027,
   "authorId": 8,
   "authorName": "Siska Irma Diana",
-  "lastSyncedAt": "2026-12-31T18:43:19.528Z",
+  "lastSyncedAt": "2027-01-02T11:27:57.977Z",
   "holidays": [],
-  "articles": []
+  "articles": [
+    {
+      "wordpressId": 14114,
+      "authorId": 8,
+      "title": "Less Worry! Keuntungan Service Mobil di Bengkel Resmi",
+      "link": "https://www.honda-bintaro.com/less-worry-keuntungan-service-mobil-di-bengkel-resmi/",
+      "publishedAt": "2027-01-02T14:06:20",
+      "modifiedAt": "2027-01-02T14:06:20",
+      "thumbnailUrl": "https://www.honda-bintaro.com/wp-content/uploads/2027/01/Less-Worry-Keuntungan-Service-Mobil-di-Bengkel-Resmi-240x300.webp"
+    }
+  ]
 }
